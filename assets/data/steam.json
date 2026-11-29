@@ -21,13 +21,13 @@
     {
       "appid": 3240220,
       "name": "Grand Theft Auto V Enhanced",
-      "playtime_hours": 614,
+      "playtime_hours": 615,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg"
     }
   ],
-  "currentlyPlaying": null,
+  "currentlyPlaying": "Grand Theft Auto V Enhanced",
   "gameCount": 157,
   "friendCount": 48,
   "badgeCount": 11,
-  "lastUpdated": "2026-11-28T22:27:15.065Z"
+  "lastUpdated": "2026-11-29T03:31:53.157Z"
 }
