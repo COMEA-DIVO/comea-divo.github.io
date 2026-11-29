@@ -9,7 +9,7 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "playtime_hours": 468,
+      "playtime_hours": 469,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1172470/8986dd626da56db5f3fe09bc1b8871739de8b00d.jpg"
     },
     {
@@ -25,9 +25,9 @@
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg"
     }
   ],
-  "currentlyPlaying": "F1® 25",
+  "currentlyPlaying": null,
   "gameCount": 158,
   "friendCount": 49,
   "badgeCount": 11,
-  "lastUpdated": "2026-11-29T13:00:01.476Z"
+  "lastUpdated": "2026-11-29T21:14:42.513Z"
 }
