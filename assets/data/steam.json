@@ -25,9 +25,9 @@
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg"
     }
   ],
-  "currentlyPlaying": "Counter-Strike 2",
+  "currentlyPlaying": null,
   "gameCount": 158,
   "friendCount": 49,
   "badgeCount": 11,
-  "lastUpdated": "2026-12-05T13:00:17.606Z"
+  "lastUpdated": "2026-12-05T21:45:18.533Z"
 }
