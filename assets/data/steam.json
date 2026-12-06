@@ -21,13 +21,13 @@
     {
       "appid": 3240220,
       "name": "Grand Theft Auto V Enhanced",
-      "playtime_hours": 625,
+      "playtime_hours": 629,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg"
     }
   ],
-  "currentlyPlaying": null,
+  "currentlyPlaying": "NekoTrak",
   "gameCount": 158,
   "friendCount": 49,
   "badgeCount": 11,
-  "lastUpdated": "2026-12-06T03:00:40.993Z"
+  "lastUpdated": "2026-12-06T12:57:16.956Z"
 }
