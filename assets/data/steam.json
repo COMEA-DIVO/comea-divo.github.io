@@ -3,13 +3,13 @@
     {
       "appid": 284160,
       "name": "BeamNG.drive",
-      "playtime_hours": 558,
+      "playtime_hours": 559,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/284160/34f8997c32b2f463caf2014aab4a95109a896ecc.jpg"
     },
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "playtime_hours": 473,
+      "playtime_hours": 476,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1172470/8986dd626da56db5f3fe09bc1b8871739de8b00d.jpg"
     },
     {
@@ -25,9 +25,9 @@
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg"
     }
   ],
-  "currentlyPlaying": null,
+  "currentlyPlaying": "NekoTrak",
   "gameCount": 158,
   "friendCount": 49,
   "badgeCount": 11,
-  "lastUpdated": "2026-12-07T03:03:05.571Z"
+  "lastUpdated": "2026-12-07T14:48:05.145Z"
 }
