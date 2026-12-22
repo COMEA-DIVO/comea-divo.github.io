@@ -9,7 +9,7 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "playtime_hours": 493,
+      "playtime_hours": 496,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/1172470/8986dd626da56db5f3fe09bc1b8871739de8b00d.jpg"
     },
     {
@@ -25,9 +25,9 @@
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg"
     }
   ],
-  "currentlyPlaying": "10 Million Pixels",
+  "currentlyPlaying": null,
   "gameCount": 164,
   "friendCount": 45,
   "badgeCount": 12,
-  "lastUpdated": "2026-12-22T11:05:35.249Z"
+  "lastUpdated": "2026-12-22T18:53:21.545Z"
 }
