@@ -3,7 +3,7 @@
     {
       "appid": 284160,
       "name": "BeamNG.drive",
-      "playtime_hours": 559,
+      "playtime_hours": 560,
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/284160/34f8997c32b2f463caf2014aab4a95109a896ecc.jpg"
     },
     {
@@ -25,9 +25,9 @@
       "icon": "https://media.steampowered.com/steamcommunity/public/images/apps/3240220/8355a7bbdb704f727bfba80ec56bc7228991338e.jpg"
     }
   ],
-  "currentlyPlaying": "NekoTrak",
+  "currentlyPlaying": null,
   "gameCount": 164,
   "friendCount": 45,
   "badgeCount": 12,
-  "lastUpdated": "2026-12-23T13:16:54.894Z"
+  "lastUpdated": "2026-12-23T19:48:18.078Z"
 }
